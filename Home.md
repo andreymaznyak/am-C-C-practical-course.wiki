@@ -8,7 +8,7 @@
 Другие ресурсы
 * [Видео уроки по С++](https://www.youtube.com/watch?v=x5MB9RfJFlU&index=1&list=PLSFKaqzwymbT14SCPfcJLYeGRghGTOOTy) 
 * [Перевод гарвардского курса по программированию](https://www.youtube.com/playlist?annotation_id=annotation_84963319&feature=iv&list=PLawfWYMUziZqyUL5QDLVbe3j5BKWj42E5&src_vid=Sy_wba7l1UU)
-
+* [Учебник павловской по С/C++](http://www.hel.susu.ru/oop/pavl.pdf)
 
 
 
